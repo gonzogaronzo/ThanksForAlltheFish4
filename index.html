@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dolphin–Fish Logic Puzzle</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Dolphin–Fish Logic Puzzle</h1>
+      <p>
+        Six dolphins and six fish from the world of Douglas Adams have teamed up,
+        but who belongs with whom? Use the clues below to deduce which fish is
+        paired with which dolphin. The artwork has been kept deliberately
+        similar so you’ll need your wits, not your eyes, to solve the puzzle.
+      </p>
+    </header>
+    <main>
+      <section id="puzzle-container">
+        <!-- Each row is injected by script.js -->
+      </section>
+
+      <section id="fish-container">
+        <h2>Available Fish</h2>
+        <div id="fish-list" class="fish-grid">
+          <!-- Fish thumbnails injected by script.js -->
+        </div>
+      </section>
+      <button id="check-btn">Check Answers</button>
+      <p id="result" aria-live="polite"></p>
+      <section id="clue-section">
+        <h2>Clues</h2>
+        <ul id="clues-list">
+          <!-- Clues inserted via script.js -->
+        </ul>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
